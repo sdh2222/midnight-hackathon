@@ -28,7 +28,7 @@
     "@midnight-ntwrk/testkit-js": "4.1.1",
     "@midnight-ntwrk/wallet-sdk": "1.2.0",
     "rxjs": "7.8.2",
-    "ws": "8.21.3"
+    "ws": "8.23.0"
   },
   "devDependencies": {
     "@types/node": "^22.15.0",
